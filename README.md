@@ -1,8 +1,8 @@
 # Tiny checkers engine
 
 [![Competition](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![Rank](https://make.fun/badge/tiny-checkers-01-run-20261201/YUYU20061107/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![Reward](https://make.fun/badge/tiny-checkers-01-run-20261201/YUYU20061107/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Rank](https://make.fun/badge/tiny-checkers-01-run-20261201/YUYU20061107/tiny-checkers-engine./rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Reward](https://make.fun/badge/tiny-checkers-01-run-20261201/YUYU20061107/tiny-checkers-engine./reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
 A single-file English draughts engine for the make.fun tiny-checkers-01 run.
 `main.py` is the whole program: under 4 KB, Python standard library only.
